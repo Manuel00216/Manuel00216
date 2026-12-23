@@ -27,7 +27,7 @@
 
 ### Languages:
 
-<p><img src="https://skillicons.dev/icons?i=js,ts,php,cs,html,css" alt="JavaScript, TypeScript, PHP, C#, HTML, CSS" /></p>
+<p><img src="https://skillicons.dev/icons?i=js,ts,php,py,java,cs,html,css" alt="JavaScript, TypeScript, PHP, Python, Java, C#, HTML, CSS" /></p>
 
 ### Frontend & mobile:
 
