@@ -28,48 +28,19 @@
   <a href="https://discord.com/users/1394698819525935226"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" width="48" height="48" /></a>
 </p>
 
-### Languages:
+### Tech stack:
 
-<p><img src="https://skillicons.dev/icons?i=js,ts,php,py,java,cs,html,css" alt="JavaScript, TypeScript, PHP, Python, Java, C#, HTML, CSS" /></p>
+<table>
+  <tr><td width="130"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=js,ts,php,py,java,cs,html,css" alt="JavaScript, TypeScript, PHP, Python, Java, C#, HTML, CSS" height="40" /></td></tr>
+  <tr><td width="130"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind" alt="Next.js, React, Vite, Tailwind CSS" height="40" /></td></tr>
+  <tr><td width="130"><b>Mobile</b></td><td><img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React Native" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" /></td></tr>
+  <tr><td width="130"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,supabase" alt="Laravel, Node.js, Express, Supabase" height="40" /></td></tr>
+  <tr><td width="130"><b>Database</b></td><td><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="PostgreSQL, MySQL, SQLite, MongoDB" height="40" /></td></tr>
+  <tr><td width="130"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,docker,vercel,vitest,figma,unity" alt="Git, GitHub, GitHub Actions, VS Code, Visual Studio, Docker, Vercel, Vitest, Figma, Unity" height="40" /></td></tr>
+  <tr><td width="130"><b>Integrations</b></td><td><img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" /> <img src="https://img.shields.io/badge/PayMongo-00A88F?style=for-the-badge" alt="PayMongo" /> <img src="https://img.shields.io/badge/Xendit-4573FF?style=for-the-badge" alt="Xendit" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" /></td></tr>
+  <tr><td width="130"><b>AI tools</b></td><td><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" /> <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" /> <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /> <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /></td></tr>
+</table>
 
-### Frontend & mobile:
-
-<p><img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind" alt="Next.js, React and React Native, Vite, Tailwind CSS" /></p>
-
-### Backend & services:
-
-<p><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,supabase" alt="Laravel, Node.js, Express, Supabase" /></p>
-
-### Database:
-
-<p><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="PostgreSQL, MySQL, SQLite, MongoDB" /></p>
-
-### Tools & deploy:
-
-<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,docker,vercel,vitest,figma,unity" alt="Git, GitHub, GitHub Actions, VS Code, Visual Studio, Docker, Vercel, Vitest, Figma, Unity" /></p>
-
-### Mobile, testing & integrations:
-
-<p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React Native" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/PayMongo-00A88F?style=for-the-badge" alt="PayMongo" />
-  <img src="https://img.shields.io/badge/Xendit-4573FF?style=for-the-badge" alt="Xendit" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
-</p>
-
-### AI tools:
-
-<p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-</p>
 
 ### GitHub activity:
 
