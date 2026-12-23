@@ -46,7 +46,7 @@
 
 ### Tools & deploy:
 
-<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,docker,vercel,vitest,unity" alt="Git, GitHub, GitHub Actions, VS Code, Visual Studio, Docker, Vercel, Vitest, Unity" /></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,docker,vercel,vitest,figma,unity" alt="Git, GitHub, GitHub Actions, VS Code, Visual Studio, Docker, Vercel, Vitest, Figma, Unity" /></p>
 
 ### Mobile, testing & integrations:
 
