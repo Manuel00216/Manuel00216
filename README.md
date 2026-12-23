@@ -71,9 +71,6 @@
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
-### GitHub streak:
+### GitHub activity:
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Manuel00216&theme=dark&hide_border=true&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2&disable_animations=true">
-  <img src="https://streak-stats.demolab.com/?user=Manuel00216&hide_border=true&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2&disable_animations=true" alt="Manuel's GitHub streak: total contributions, current streak and longest streak" />
-</picture>
+<p><img src="assets/activity.svg" alt="GitHub activity card: contributions in the last year, active days and longest streak" width="100%" /></p>
