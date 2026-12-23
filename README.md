@@ -26,6 +26,7 @@
   <a href="mailto:manuelbrillantes00@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="48" height="48" /></a>
   <a href="https://www.instagram.com/man_bril/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="48" height="48" /></a>
   <a href="https://www.tiktok.com/@manuel.brilllante"><img src="assets/tiktok.svg" alt="TikTok" width="48" height="48" /></a>
+  <a href="https://discord.com/users/1394698819525935226"><img src="https://skillicons.dev/icons?i=discord" alt="Discord" width="48" height="48" /></a>
 </p>
 
 ### Languages:
