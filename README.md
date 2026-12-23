@@ -27,53 +27,50 @@
 
 ### Languages:
 
-<p><img src="https://skillicons.dev/icons?i=ts,js,html,css,cs" alt="TypeScript, JavaScript, HTML, CSS, C#" /></p>
+<p><img src="https://skillicons.dev/icons?i=js,ts,php,cs,html,css" alt="JavaScript, TypeScript, PHP, C#, HTML, CSS" /></p>
 
 ### Frontend & mobile:
 
 <p><img src="https://skillicons.dev/icons?i=nextjs,react,vite,tailwind" alt="Next.js, React and React Native, Vite, Tailwind CSS" /></p>
 
+### Backend & services:
+
+<p><img src="https://skillicons.dev/icons?i=laravel,nodejs,express,supabase" alt="Laravel, Node.js, Express, Supabase" /></p>
+
+### Database:
+
+<p><img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" /></p>
+
+### Tools & deploy:
+
+<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vercel,vitest,unity" alt="Git, GitHub, GitHub Actions, VS Code, Vercel, Vitest, Unity" /></p>
+
+### Mobile, testing & integrations:
+
 <p>
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React Native" />
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
-</p>
-
-### Backend & database:
-
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mongodb" alt="Node.js, Express, Supabase, PostgreSQL, MongoDB" /></p>
-
-### Games, tools & deploy:
-
-<p><img src="https://skillicons.dev/icons?i=unity,git,github,vscode,vercel" alt="Unity, Git, GitHub, VS Code, Vercel" /></p>
-
-### AI assistants & models:
-
-<p>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-</p>
-
-### AI coding tools:
-
-<p>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" />
-</p>
-
-### Payments, testing & automation:
-
-<p>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/PayMongo-00A88F?style=for-the-badge" alt="PayMongo" />
   <img src="https://img.shields.io/badge/Xendit-4573FF?style=for-the-badge" alt="Xendit" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
 </p>
 
+### AI tools:
+
+<p>
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+</p>
+
 ### GitHub streak:
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=Manuel00216&theme=default&hide_border=true" alt="Manuel's GitHub streak: total contributions, current streak and longest streak" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Manuel00216&theme=dark&hide_border=true&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2&disable_animations=true">
+  <img src="https://streak-stats.demolab.com/?user=Manuel00216&hide_border=true&ring=0A66C2&fire=0A66C2&currStreakLabel=0A66C2&disable_animations=true" alt="Manuel's GitHub streak: total contributions, current streak and longest streak" />
+</picture>
