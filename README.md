@@ -39,11 +39,11 @@
 
 ### Database:
 
-<p><img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="PostgreSQL, MongoDB" /></p>
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" alt="PostgreSQL, MySQL, SQLite, MongoDB" /></p>
 
 ### Tools & deploy:
 
-<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,vercel,vitest,unity" alt="Git, GitHub, GitHub Actions, VS Code, Vercel, Vitest, Unity" /></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,docker,vercel,vitest,unity" alt="Git, GitHub, GitHub Actions, VS Code, Visual Studio, Docker, Vercel, Vitest, Unity" /></p>
 
 ### Mobile, testing & integrations:
 
