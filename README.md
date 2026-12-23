@@ -21,8 +21,11 @@
 ### Connect with me:
 
 <p>
-  <a href="https://www.linkedin.com/in/manuelbrillantes"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:manuelbrillantes00@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
+  <a href="https://www.facebook.com/Manuelbrillantes00"><img src="assets/facebook.svg" alt="Facebook" width="48" height="48" /></a>
+  <a href="https://www.linkedin.com/in/manuelbrillantes"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48" height="48" /></a>
+  <a href="mailto:manuelbrillantes00@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="48" height="48" /></a>
+  <a href="https://www.instagram.com/man_bril/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="48" height="48" /></a>
+  <a href="https://www.tiktok.com/@manuel.brilllante"><img src="assets/tiktok.svg" alt="TikTok" width="48" height="48" /></a>
 </p>
 
 ### Languages:
