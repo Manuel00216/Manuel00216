@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋, I'm Manuel Brillantes</h1>
-<h3 align="center">Full-Stack Web Developer · Aspiring AI Automation Engineer · Bulacan, PH</h3>
+<p align="center"><img src="assets/banner.svg" alt="Manuel Brillantes, Full-Stack Web Developer and Aspiring AI Automation Engineer" width="100%" /></p>
 
 <p align="center">
   <a href="https://manuel-brillantes.vercel.app"><img src="https://img.shields.io/badge/Portfolio-manuel--brillantes.vercel.app-0A66C2?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
