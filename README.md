@@ -11,7 +11,7 @@
 - 🏠 Lead developer of **[MANNA](https://www.bethlehemhouseofbreads.org)**, a donation and inventory system used by Bethlehem House of Bread staff (team capstone)
 - 🛍️ Built **[RobertJShop](https://robertjshop.store)**, a marketplace that brings multiple shops into one storefront ([code](https://github.com/Manuel00216/RobertJ-OnlineShop))
 - 🔭 Building **[Zhen Blinds and Curtains](https://manuel-brillantes.vercel.app/projects/zhen-blinds)**, a quote and booking platform with 150+ automated tests
-- 🤖 Built an **[AI Message Assistant](https://github.com/Manuel00216/ai-message-assistant)** with n8n and Google Gemini. It drafts customer replies, and a person approves them (independent project)
+- 🤖 Built an **[AI Message Assistant](https://github.com/Manuel00216/ai-message-assistant)** with n8n and Google Gemini. It drafts customer replies, and a person approves them
 - 🌱 Also building the **[AI Automation Engineering Academy](https://github.com/Manuel00216/ai-automation-engineering-academy)**, an open learning program for AI and workflow automation
 - 👀 All my projects: **[manuel-brillantes.vercel.app/projects](https://manuel-brillantes.vercel.app/projects)**
 - 📄 My résumé: **[view or download](https://manuel-brillantes.vercel.app/resume)**
