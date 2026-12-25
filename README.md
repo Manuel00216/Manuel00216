@@ -6,7 +6,7 @@
 </p>
 
 - 🎓 **4th-year BSIT student** at STI College Baliwag (expected 2027)
-- 🔎 **Looking for a 486-hour OJT** in Metro Manila, starting **January 18, 2027**
+- 🔎 **Looking for a 486-hour OJT** in Metro Manila or Bulacan, starting **January 18, 2027**
 - 💼 **Open for freelance and part-time work:** online stores, booking platforms and management systems
 - 🏠 Lead developer of **[MANNA](https://www.bethlehemhouseofbreads.org)**, a donation and inventory system used by Bethlehem House of Bread staff (team capstone)
 - 🛍️ Built **[RobertJShop](https://robertjshop.store)**, a marketplace that brings multiple shops into one storefront ([code](https://github.com/Manuel00216/RobertJ-OnlineShop))
